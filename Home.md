@@ -1,7 +1,7 @@
 ## Index
 
-- What and why of Docker
-- Docker vs virtual machines
+- [What and why of Docker](#what-and-why-of-docker)
+- [Docker vs virtual machines](#docker-vs-virtual-machines)
 - Install docker locally 
 - Images vs containers
 - Public and private registries
@@ -14,7 +14,7 @@
 
 ---
 
-## What and why of Docker: 
+## What and why of Docker<a name="what-and-why-docker"></a>
 
  - Virtualization software that allows to run applications in isolated containers.
  - Packages application with all dependencies, configurations, libraries, and runtime.
@@ -29,4 +29,17 @@
 
 ---
 
+## Docker vs virtual machines <a name="docker-vs-virtual-machines"></a>
+
+- Docker is virtualization tool, then why not virtual machines?
+
+| **Docker** | **Virtual Machines** |
+|------------|----------------------|
+| Runs on the host OS | Hypervisor runs multiple virtual machines |
+| Runs containers | Each VM has its own OS |
+| Containers share the host OS | Each VM has its own memory, CPU, storage |
+| Containers share the kernel | Each VM has its own kernel |
+| Containers are lightweight | Each VM has its own boot time |
+| Containers boot instantly | Each VM has its own overhead |
+| Containers have low overhead | |
 
