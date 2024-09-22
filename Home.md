@@ -16,3 +16,17 @@
 
 ## What and why of Docker: 
 
+ - Virtualization software that allows to run applications in isolated containers.
+ - Packages application with all dependencies, configurations, libraries, and runtime.
+
+ Why is a big deal? and how it was being done before?
+
+ - Each developer had to install, and configure all dependencies on their local machine.
+ - Machine or platform dependent issues.
+ - Multiple commands to run the application.
+
+With the help of Docker, dtart service as a container and run it anywhere using one command.
+
+---
+
+
